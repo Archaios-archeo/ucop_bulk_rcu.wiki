@@ -1,1 +1,1 @@
-Welcome to the ucop_bulk_rcu wiki!
+Welcome to the UCOP bulk upload to Al-Ula DB wiki!
